@@ -9,4 +9,5 @@ Proyecto de Sprint donde se implementara la Administración de una Biblioteca
 3. Todas las tablas que no sean catálogos  nombrados en el punto 1 llevan bitácora en el after (AUI)
 4. Crear las secuencias correspondientes por tabla y bitácora
 5. Crear usuario biblioteca, con password biblio
+6. El campo de control estatusregistro, el cero es para registro valido y 99 para invalido
 
