@@ -8,5 +8,5 @@ Proyecto de Sprint donde se implementara la Administración de una Biblioteca
 2. Cuando se haga un prestamo, se debe de generar su devolución, con un estatus, a través de un procedimiento almacenado.
 3. Todas las tablas que no sean catálogos  nombrados en el punto 1 llevan bitácora en el after (AUI)
 4. Crear las secuencias correspondientes por tabla y bitácora
-5.
+5. Crear usuario biblioteca, con password biblio
 
